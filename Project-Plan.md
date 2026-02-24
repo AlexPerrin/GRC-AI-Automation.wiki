@@ -92,8 +92,6 @@ The organization may not be able to send sensitive vendor documentation to exter
 
 The system must be auditable for internal and external compliance purposes. All AI outputs must be logged with model version, prompt version, and timestamp.
 
----
-
 ## 3. Solution Brainstorm and Evaluation
 
 ### Option A — Full Manual Process with Lightweight Tooling
@@ -128,7 +126,7 @@ Option C — AI-Augmented Workflow with LLM Document Analysis — is the recomme
 
 ## 4. Implementation Roadmap
 
-### Phase 0 — Discovery and Foundation (Weeks 1–4)
+### Phase 0 — Discovery and Foundation
 
 The goal of this phase is to establish the technical and organizational foundation before any AI development begins. Key activities include: mapping the existing workflow in detail across all four teams (interviews, process documentation), auditing the current document types and formats used in each review stage, selecting and procuring the AI platform and infrastructure, establishing data classification and handling policies for vendor documents, defining risk scoring rubrics and decision thresholds with each team, and standing up the core project team (AI/ML engineer, backend engineer, GRC SME, security architect, project manager).
 
@@ -140,7 +138,7 @@ Build the foundational components that all subsequent modules depend on. This in
 
 Deliverables: Document ingestion pipeline operational, RAG pipeline validated on sample documents, workflow state machine functional with manual triggers, and audit log capturing all events.
 
-### Phase 2 — Stage 1 and 2 AI Modules (Weeks 10–16)
+### Phase 2 — Stage 1 and 2 AI Modules
 
 Build and validate the AI review modules for the first two workflow stages.
 
@@ -152,7 +150,7 @@ Each module undergoes validation against a test set of historical vendor reviews
 
 Deliverables: Stage 1 and Stage 2 AI modules deployed to staging, validated against historical cases, human review UI for approvals, and integration with the notification system.
 
-### Phase 3 — NDA Workflow and Stage 3 and 4 AI Modules (Weeks 17–24)
+### Phase 3 — NDA Workflow and Stage 3 and 4 AI Modules
 
 Implement the NDA gating mechanism and build the Security and Financial review modules.
 
@@ -166,23 +164,21 @@ Both modules produce structured risk summaries with per-criterion scoring, cited
 
 Deliverables: NDA automation live, Stage 3 and Stage 4 AI modules deployed to staging, end-to-end workflow functional in staging environment.
 
-### Phase 4 — Integration, Testing, and Pilot (Weeks 25–30)
+### Phase 4 — Integration, Testing, and Pilot
 
 Integrate all components into a unified end-to-end workflow. Conduct end-to-end testing with a representative set of test cases across all four stages. Run a controlled pilot with 5–10 real incoming vendor onboarding requests, with parallel manual review to compare AI outputs against expert assessments. Collect structured feedback from all four review teams. Tune prompts, scoring rubrics, and thresholds based on pilot findings.
 
 Deliverables: End-to-end integration complete, pilot results report, tuning applied, stakeholder sign-off for production launch.
 
-### Phase 5 — Production Launch and Operationalization (Weeks 31–34)
+### Phase 5 — Production Launch and Operationalization
 
 Deploy to production. Conduct training for all four review teams on the new workflow and human review interface. Establish an operational runbook covering incident response, model output quality monitoring, regulatory knowledge base update procedures, and escalation paths. Define ongoing KPIs (cycle time, reviewer hours per vendor, decision consistency, audit findings).
 
 Deliverables: Production deployment, training complete, runbook published, KPI dashboard live.
 
-### Phase 6 — Continuous Improvement (Ongoing)
+### Phase 6 — Continuous Improvement
 
 Establish a quarterly review cycle to update regulatory knowledge bases as frameworks evolve, retune risk scoring models based on accumulated decision data, expand automation coverage (e.g., automated vendor re-assessment on renewal), and evaluate new model capabilities as they become available.
-
----
 
 ## 5. Detailed Solution Specification
 
