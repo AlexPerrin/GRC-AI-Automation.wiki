@@ -23,7 +23,7 @@ INTAKE
   / REJECTED               (exit from any stage)
 ```
 
-## Updated Repo Structure
+## Repo Structure
 
 ```
 vendor-onboarding/
