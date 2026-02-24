@@ -58,8 +58,6 @@ The downstream consequences are vendor onboarding cycles measured in weeks or mo
 
 AI automation can accelerate and augment every stage of this workflow: extracting and analyzing vendor documentation, cross-referencing regulatory requirements, flagging risks against defined risk appetite thresholds, generating structured review summaries for human decision-makers, and maintaining a full audit trail — all while reducing the manual burden on skilled reviewers.
 
----
-
 ## 2. Requirements and Constraints
 
 ### Functional Requirements
@@ -121,8 +119,6 @@ Evaluation: Rejected outright. Regulatory and contractual liability, the complex
 ### Recommended Solution
 
 Option C — AI-Augmented Workflow with LLM Document Analysis — is the recommended approach, with RPA-style automation (Option B) incorporated for document routing, NDA trigger management, and notification handling. The architecture is a human-in-the-loop AI system with four AI-assisted review modules, one per workflow stage, orchestrated by a central workflow engine with a shared audit log and document store.
-
----
 
 ## 4. Implementation Roadmap
 
