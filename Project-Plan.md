@@ -1,5 +1,3 @@
-# AI Automation Workflow: GRC Vendor Onboarding — Project Plan
-
 ## 1. Problem Definition
 
 ### Workflow
