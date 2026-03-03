@@ -11,3 +11,6 @@ Requirements, constraints, scope, success criteria, and solution ideation.
 
 **[Project Plan](Project-Plan)**
 7-day build plan for a functional proof-of-concept covering all four onboarding stages with a React frontend, Python/FastAPI backend, and RAG-powered AI analysis.
+
+**[Technical Specification](Technical-Specification)**
+Repo Structure, Data Models, Workflow State Machine, API Endpoints, WorkflowService, AI Analysis Modules, LLM Client, RAG Layer, Knowledge Base, Configuration, Docker Compose, Testing, Mock Data, Quickstart
