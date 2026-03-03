@@ -6,8 +6,8 @@ This project explores replacing that process with an AI-augmented workflow: stru
 
 ## Pages
 
-**[Problem Definition](Problem Definition)**
+**[Problem Definition](Problem-Definition)**
 Requirements, constraints, scope, success criteria, and solution ideation.
 
-**[Project Plan](Project Plan)**
+**[Project Plan](Project-Plan)**
 7-day build plan for a functional proof-of-concept covering all four onboarding stages with a React frontend, Python/FastAPI backend, and RAG-powered AI analysis.
